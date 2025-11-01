@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"todoapp-9b185","appId":"1:199644237377:android:b18230d9584036571700c0","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"todoapp-9b185","configurations":{"android":"1:199644237377:android:b18230d9584036571700c0","ios":"1:199644237377:ios:5b78e59fd0865bfd1700c0"}}}}}}
